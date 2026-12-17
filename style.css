@@ -1,0 +1,6 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+body { padding: 20px; background: #fff5f5; color: #333; }
+nav { margin-bottom: 20px; }
+nav a { text-decoration: none; color: #d6336c; margin-right: 15px; }
+h1 { color: #d6336c; text-align: center; }
+p { margin-bottom: 10px; line-height: 1.5; }
